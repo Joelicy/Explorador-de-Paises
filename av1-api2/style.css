@@ -1,0 +1,78 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+section{
+    height: 100vh;
+    background-image: url(Design\ sem\ nome.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+}
+
+input{
+    border-radius: 40px;
+    width: 900px;
+    height: 50px;
+    padding: 10px 25px;
+    font-size: 16px;
+    border:3px solid  #5F7279;
+}
+
+.input{
+   position: relative;
+}
+
+.corpo{
+    background-color: #EFEFED;
+    width: 1000px;
+    display: flex;
+    justify-content: center;
+    height: auto;
+    padding: 15px;
+    border-radius: 30px;
+}
+
+i{
+    font-size: 30px;
+}
+
+.input input::placeholder{
+    color: rgb(164, 159, 159);
+}
+
+.input i{
+    position: absolute;
+    right: 60px;
+    font-size: 30px;
+    top: 51%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #5F7279;
+}
+
+.clear-button {
+  position: absolute; /* Posiciona o span no canto direito */
+  right: 97px; /* Ajusta a distância do canto direito */
+  top: 50%; /* Alinha verticalmente no centro do input */
+  transform: translateY(-50%); /* Ajusta a posição para o centro */
+  cursor: pointer; /* Muda o cursor para indicar que é clicável */
+  font-size: 20px;
+}
+
+.informacoes{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 20px;
+}
+
+p{
+    margin-top: 5px;
+}
